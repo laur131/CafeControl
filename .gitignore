@@ -1,16 +1,22 @@
-# Compiled class file
+# Base de datos local
+cafecontrol.db
+*.db
+
+# Archivos generados por Maven
+target/
+
+# Archivos temporales de Java
 *.class
-
-# Log file
 *.log
-
-# BlueJ files
 *.ctxt
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# Archivos del IDE
+.idea/
+.vscode/
+*.iml
 
-# Package Files #
+# Archivos temporales y paquetes
+.mtj.tmp/
 *.jar
 *.war
 *.nar
@@ -19,6 +25,10 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Registros de errores de Java
 hs_err_pid*
 replay_pid*
